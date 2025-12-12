@@ -1,8 +1,9 @@
-Hari,Suhu,Kelembapan
-Senin,25.5,83.5
-Selasa,25.5,83
-Rabu,26,80.5
-Kamis,26,82
-Jumat,26,85.5
-Sabtu,26,84.5
-Minggu,22,91
+Hari,Cuaca,Suhu,Kelembapan
+Senin,Hujan Ringan,26.0,85.5
+Selasa,Berawan,25.5,83.5
+Rabu,Berawan,25.5,83.0
+Kamis,Berawan,26.0,80.5
+Jumat,Hujan Ringan,26.0,82.0
+Sabtu,Berawan,26.0,85.5
+Minggu,Berawan,26.0,84.5
+Hari Ekstra,Berawan,22.0,91.0

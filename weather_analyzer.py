@@ -1,20 +1,21 @@
 import pandas as pd
-import plotly.express as px   
+import plotly.express as px
 
 class WeatherAnalyzer:
     def __init__(self, filepath):
         self.data = pd.read_csv(filepath)
-
-    def filter_provinsi(self, provinsi):
-        return self.data[self.data["Provinsi"] == provinsi]
-
+        
     def plot_suhu(self, data):
         fig = px.line(
             data,
             x="Hari",
             y="Suhu",
-            markers=True,
-            title="Grafik Suhu Mingguan"
+            markers=True
+        )
+        fig.update_layout(
+            yaxis_title="°C",
+            xaxis_title="",
+            showlegend=False
         )
         return fig
 
@@ -23,8 +24,12 @@ class WeatherAnalyzer:
             data,
             x="Hari",
             y="Kelembapan",
-            markers=True,
-            title="Grafik Kelembapan Mingguan"
+            markers=True
+        )
+        fig.update_layout(
+            yaxis_title="%",
+            xaxis_title="",
+            showlegend=False
         )
         return fig
 
